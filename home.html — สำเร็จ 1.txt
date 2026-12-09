@@ -214,7 +214,7 @@ alt="รูปผู้จัดทำ">
 
 <h1><i class="fa-solid fa-address-book"></i> ติดต่อเรา</h1>
 
-<p><i class="fa-solid fa-phone"></i> เบอร์โทร 091835-8943</p>
+<p><i class="fa-solid fa-phone"></i> เบอร์โทร: 091835-8943</p>
 
 <p>
 <i class="fa-brands fa-instagram"></i>
