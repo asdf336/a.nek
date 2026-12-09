@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เว็บไซต์ส่วนตัวของศิริรัตน์</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* เมนูด้านซ้าย */
+.menu {
+    width: 220px;
+    min-height: 100vh;
+    background: #ffd6e8;
+    padding: 15px;
+    flex-shrink: 0;
+}
+
+.menu h2 {
+    text-align: center;
+    color: #e84393;
+}
+
+.menu a {
+    display: block;
+    background: white;
+    color: #e84393;
+    text-decoration: none;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.menu a:hover {
+    background: hotpink;
+    color: white;
+}
+
+/* พื้นที่เนื้อหา */
+.content {
+    flex: 1;
+    background: aliceblue;
+    text-align: center;
+    color: #333;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+h1, h2 {
+    color: #e84393;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    max-width: 90%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid pink;
+    box-shadow: 0 5px 15px #ddd;
+}
+
+section {
+    padding: 20px;
+}
+
+p {
+    line-height: 1.8;
+}
+
+i {
+    color: hotpink;
+}
+
+footer {
+    background: #ffd6e8;
+    padding: 15px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: hotpink;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #e84393;
+}
+
+/* ซ่อนเนื้อหาแต่ละหน้า */
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+/* รองรับโทรศัพท์ */
+@media (max-width: 600px) {
+    body {
+        flex-direction: column;
+    }
+
+    .menu {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .menu a {
+        display: inline-block;
+        margin: 4px;
+        padding: 10px;
+    }
+
+    .content {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- เมนูด้านซ้าย -->
+<div class="menu">
+
+<h2><i class="fa-solid fa-heart"></i> เมนู</h2>
+
+<a href="#" onclick="showPage('home')">
+<i class="fa-solid fa-house"></i> หน้าแรก
+</a>
+
+<a href="#" onclick="showPage('about')">
+<i class="fa-solid fa-user"></i> เกี่ยวกับเรา
+</a>
+
+<a href="#" onclick="showPage('contact')">
+<i class="fa-solid fa-address-book"></i> ติดต่อเรา
+</a>
+
+<a href="#" onclick="showPage('lesson')">
+<i class="fa-solid fa-book"></i> บทเรียน
+</a>
+
+</div>
+
+<!-- เนื้อหาด้านขวา -->
+<div class="content">
+
+<!-- หน้าแรก -->
+<div id="home" class="page active">
+
+<section>
+
+<i class="fa-solid fa-heart" style="font-size:40px"></i>
+
+<h1>เว็บไซต์ส่วนตัวของศิริรัตน์</h1>
+
+<p>ยินดีต้อนรับเข้าสู่เว็บไซต์ของฉัน</p>
+
+<p>เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำประวัติส่วนตัวและข้อมูลต่าง ๆ</p>
+
+<img src=https://scontent.fbkk13-3.fna.fbcdn.net/v/t1.6435-9/107872615_781836009223980_8265417710728408327_n.jpg?stp=dst-jpg_tt6&cstp=mx1000x1000&ctp=s1000x1000&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHcRnOUF_7Krkbi1sR88vKMIa-uCbpYVOshr64JulhU67A3Jjkrp_afEBpoKkCIoxSgLXYovEwEoDKwL4uhDU9q&_nc_ohc=NwbYuwWNMxcQ7kNvwGvbtgX&_nc_oc=Adpooe2-0j9VQS7w1_djNveU_BaeK6a2jGrFUOSkgPubyR0scVpfvaeN97qVPbmGCR8&_nc_zt=23&_nc_ht=scontent.fbkk13-3.fna&_nc_gid=Q_PA6cxpjr_9v3CCWVl7RQ&_nc_ss=7b3a8&oh=00_AQU42dhDQXTSy_k95maZME43Ro1xMg8AM0cgGmsQhl5FwQ&oe=6B3F1CB8
+alt="รูปผู้จัดทำ">
+
+</section>
+
+</div>
+
+<!-- เกี่ยวกับเรา -->
+<div id="about" class="page">
+
+<section>
+
+<h1><i class="fa-solid fa-user"></i> เกี่ยวกับเรา</h1>
+
+<h2>ศิริรัตน์ เช่นรัมย์</h2>
+
+<p><i class="fa-solid fa-heart"></i> ชื่อเล่น ฟิล์ม</p>
+
+<p><i class="fa-solid fa-calendar"></i> เกิดวันที่ 25/09/2547</p>
+
+<p>
+<i class="fa-solid fa-graduation-cap"></i>
+มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี
+</p>
+
+</section>
+
+</div>
+
+<!-- ติดต่อเรา -->
+<div id="contact" class="page">
+
+<section>
+
+<h1><i class="fa-solid fa-address-book"></i> ติดต่อเรา</h1>
+
+<p><i class="fa-solid fa-phone"></i> เบอร์โทร 091835-8943</p>
+
+<p>
+<i class="fa-brands fa-instagram"></i>
+Instagram: film.scyy
+</p>
+
+<p>
+<i class="fa-brands fa-facebook"></i>
+Facebook: Sirirat chenram
+</p>
+
+</section>
+
+</div>
+
+<!-- บทเรียน -->
+<div id="lesson" class="page">
+
+<section>
+
+<h1><i class="fa-solid fa-book"></i> บทเรียน HTML</h1>
+
+<p>HTML เป็นภาษาที่ใช้สร้างโครงสร้างเว็บไซต์</p>
+
+<p>
+HTML สามารถใช้แสดงข้อความ รูปภาพ ลิงก์
+และเนื้อหาต่าง ๆ บนเว็บไซต์ได้
+</p>
+
+<i class="fa-solid fa-graduation-cap"
+style="font-size:60px"></i>
+
+<h2>การเรียนรู้ HTML</h2>
+
+<p>การใช้ Frames ช่วยแบ่งหน้าจอเว็บไซต์ออกเป็นส่วนต่าง ๆ</p>
+
+<a href="#" class="button"
+onclick="showPage('home')">
+<i class="fa-solid fa-house"></i> กลับหน้าแรก
+</a>
+
+</section>
+
+</div>
+
+<!-- ส่วนท้าย -->
+<footer>
+<p>เว็บไซต์จัดทำเพื่อการศึกษา</p>
+<p>ศิริรัตน์ เช่นรัมย์</p>
+</footer>
+
+</div>
+
+<script>
+function showPage(pageId) {
+
+    // ซ่อนทุกหน้า
+    let pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(page) {
+        page.classList.remove("active");
+    });
+
+    // แสดงหน้าที่เลือก
+    document.getElementById(pageId).classList.add("active");
+
+}
+</script>
+
+</body>
+</html>
